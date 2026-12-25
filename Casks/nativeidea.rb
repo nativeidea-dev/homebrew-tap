@@ -1,9 +1,9 @@
 cask "nativeidea" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.4"
-  sha256 arm:   "15154769e39491a67d8c6712b41e3cfe02e1c23f3967fafe2f4e6ba5a8451869",
-         intel: "2688a35864a9d350a433ef7340e47aae551e7034388d38d28d43f8e1d0f39e19"
+  version "0.1.5"
+  sha256 arm:   "c59bf47f371b6c57a7514d02d24cb03bf51a143f2262227beeb4a87e00bbd859",
+         intel: "57b205b10d9247ee24788fa205bffbe953fd631d3ed282b676fb786c9c029228"
 
   url "https://github.com/nativeidea-dev/nativeidea/releases/download/v#{version}/NativeIDEA-#{version}-macos-#{arch}.zip"
   name "NativeIDEA"
